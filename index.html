@@ -83,6 +83,18 @@
   .paket li{font-size:13px;color:#b9c7e2;display:flex;gap:8px;align-items:flex-start}
   .paket li::before{content:"✓";color:var(--em);font-weight:800;flex:0 0 auto}
 
+
+  /* ---------- jasa ---------- */
+  .jasa .harga{font-size:23px;margin:6px 0 2px}
+  .jasa .harga small{font-size:12.5px}
+  .jasa p.ket{font-size:12.5px;color:var(--muted);margin-top:8px;min-height:38px}
+  .jasa .btn-kecil{
+    display:inline-flex;align-items:center;gap:6px;margin-top:12px;text-decoration:none;
+    font-size:12.5px;font-weight:700;color:var(--em);border:1px solid rgba(34,211,154,.32);
+    background:rgba(34,211,154,.1);padding:9px 14px;border-radius:10px;transition:.16s;
+  }
+  .jasa .btn-kecil:hover{background:rgba(34,211,154,.2)}
+
   /* ---------- bayar ---------- */
   .bayar{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
   .rek{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;flex-wrap:wrap}
@@ -211,6 +223,47 @@
         <li>Paling hemat per pesan</li>
         <li>Prioritas saat antrean ramai</li>
       </ul>
+    </div>
+  </div>
+
+  <h2 class="sec">Jasa pengerjaan langsung</h2>
+  <p style="color:var(--muted);font-size:13px;margin:-4px 0 14px;max-width:60ch">Untuk pekerjaan yang harus tuntas sampai jadi — bukan sekadar tanya-jawab. Harga tetap, sudah termasuk pemasangan dan 300 kredit.</p>
+  <div class="grid">
+    <div class="card paket jasa">
+      <h3>Landing Page</h3>
+      <div class="harga"><small>Rp</small>250.000</div>
+      <p class="ket">Satu halaman jualan: struktur, teks, tombol WhatsApp, siap online.</p>
+      <a class="btn-kecil" href="https://wa.me/62895634581401?text=Halo%20admin%2C%20saya%20mau%20jasa%20Landing%20Page%20Rp%20250.000" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+    </div>
+    <div class="card paket jasa">
+      <h3>Web Profil Usaha</h3>
+      <div class="harga"><small>Rp</small>450.000</div>
+      <p class="ket">Beberapa halaman: profil, layanan, galeri, kontak. Cocok untuk usaha & bengkel.</p>
+      <a class="btn-kecil" href="https://wa.me/62895634581401?text=Halo%20admin%2C%20saya%20mau%20jasa%20Web%20Profil%20Usaha%20Rp%20450.000" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+    </div>
+    <div class="card paket jasa">
+      <h3>Aplikasi Ringan</h3>
+      <div class="harga"><small>Rp</small>750.000</div>
+      <p class="ket">Absensi, kasir, stok, atau dashboard sederhana — jalan di browser HP.</p>
+      <a class="btn-kecil" href="https://wa.me/62895634581401?text=Halo%20admin%2C%20saya%20mau%20jasa%20Aplikasi%20Ringan%20Rp%20750.000" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+    </div>
+    <div class="card paket jasa">
+      <h3>Modul Ajar + LKPD + ATP</h3>
+      <div class="harga"><small>Rp</small>75.000</div>
+      <p class="ket">Satu paket per mata pelajaran, siap cetak, sesuai format kurikulum.</p>
+      <a class="btn-kecil" href="https://wa.me/62895634581401?text=Halo%20admin%2C%20saya%20mau%20jasa%20Modul%20Ajar%20Rp%2075.000" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+    </div>
+    <div class="card paket jasa">
+      <h3>Pendampingan Skripsi</h3>
+      <div class="harga"><small>Rp</small>300.000</div>
+      <p class="ket">Bimbingan Bab 1 &amp; Bab 3: latar belakang, metode, instrumen, olah data.</p>
+      <a class="btn-kecil" href="https://wa.me/62895634581401?text=Halo%20admin%2C%20saya%20mau%20pendampingan%20Skripsi%20Rp%20300.000" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+    </div>
+    <div class="card paket jasa">
+      <h3>Pendampingan Tesis</h3>
+      <div class="harga"><small>Rp</small>500.000</div>
+      <p class="ket">Bimbingan Bab 1 &amp; Bab 3 tingkat magister: kerangka teori, metode, analisis.</p>
+      <a class="btn-kecil" href="https://wa.me/62895634581401?text=Halo%20admin%2C%20saya%20mau%20pendampingan%20Tesis%20Rp%20500.000" target="_blank" rel="noopener">Pesan via WhatsApp</a>
     </div>
   </div>
 
